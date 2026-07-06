@@ -1,0 +1,26 @@
+{
+  "name": "udemy-playwright",
+  "version": "1.0.0",
+  "description": "Automated Software testing with Playwright",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "tests:chrome": "playwright test --config=playwright.config.ts --project=Chromium --reporter=list",
+    "tests:firefox": "playwright test --config=playwright.config.ts --project=Firefox --reporter=list",
+    "tests:webkit": "playwright test --config=playwright.config.ts --project=Webkit --reporter=list",
+    "tests:e2e": "playwright test  --config=e2e.config.ts --project=Chromium --reporter=list",
+    "test:visual:chrome": "playwright test  --config=visual.config.ts --project=Chromium --reporter=list",
+    "test:visual:firefox": "playwright test  --config=visual.config.ts --project=Firefox --reporter=list",
+    "test:visual:webkit": "playwright test  --config=visual.config.ts --project=Webkit --reporter=list",
+    "test:visual:chrome:update": "playwright test  --config=visual.config.ts --project=Chromium --update-snapshots --reporter=list",
+    "test:visual:firefox:update": "playwright test  --config=visual.config.ts --project=Firefox --update-snapshots --reporter=list",
+    "test:visual:webkit:update": "playwright test  --config=visual.config.ts --project=Webkit --update-snapshots --reporter=list",
+    "jenkins-server": "java -jar jenkins.war --httpPort=8080 --enable-future-java" 
+  },
+  "dependencies": {
+    "@playwright/test": "^1.61.1",
+    "prettier": "^3.9.4"
+  }
+}
